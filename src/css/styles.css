@@ -1,0 +1,113 @@
+main{
+    min-width: 100vh;
+    min-height: 100vh;
+    background-image: url(../imagens/bg-repeat.jpg);
+    background-repeat: repeat-x;
+    background-position: center center;
+    background-size: contain;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.duvidas{
+    min-width: 300px;
+    min-height: 111px;
+    display: flex;
+    flex-direction: column;
+    color: #ffffff;
+}
+
+.titulo {
+    max-width: 288px;
+    max-height: 46px;
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.texto {
+    max-width: 300px;
+    max-height: 54px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.formulario {
+    min-width: 340px;
+    min-height: 378px;
+    padding: 20px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+.input {
+    max-width: 300px;
+    max-height: 35px;
+    border: 2px solid #000000;  
+    border-radius: 5px;
+    padding: 9px;
+    margin-top: 10px;
+}
+
+.area {
+    resize: none;
+    min-width: 300px;
+    min-height: 100px;
+    border: 2px solid #000000;
+    border-radius: 5px;
+    padding: 9px;
+    margin-top: 10px;
+}
+
+input::placeholder,
+textarea::placeholder{
+    font-size: 15px;
+    font-weight: 700;
+    color: #A8A8A8;
+}
+
+.texto-input{
+    margin: 10px 0;
+    font-size: 15px;
+}
+
+#btn{
+    max-width: 298px;
+    max-height: 41px;
+    border-radius: 5px;
+    border: none;
+    background-color: #3CCC87;
+    color: #ffffff;
+    padding: 12px;
+    transition: 0.5s ease;
+}
+
+#btn:hover{
+    background-color: #2f8358;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.erro{
+    max-width: 66px;
+    height: 0px;
+    font-size: 8px;
+    font-weight: 400;
+    color: #F52E2E;
+    margin-bottom: 5px;
+}
+
+
+.nao-verificado {
+    border-color: #F52E2E;
+}
+
+.verificado {
+    border-color: #00C22B;
+}
+
+.esconder {
+    display: none;
+}

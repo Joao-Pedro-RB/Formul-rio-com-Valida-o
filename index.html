@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Formulario Com Validação</title>
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/styles.css">
+</head>
+
+<body>
+
+    <main>
+        <section class="duvidas">
+            <h1 class="titulo">FICOU COM DÚVIDA? <br>NOS MANDE UMA MENSAGEM!</h1>
+            <p class="texto">Caso tenha ficado com qualquer dúvida basta nos mandar uma mensagem e entraremos em contato em menos de 24h.</p>
+        </section>
+        <form action="./index.html" method="post" enctype="application/x-www-form-urlencoded" class="formulario">
+            <input  
+                type="text"
+                name="nomeUsuario" 
+                placeholder="Nome Completo*" 
+                class="validar input"
+                value=""
+                required>
+            <p class="erro esconder">campo obrigatório</p>
+            <input 
+                type="email" 
+                name="EmailUsuario"
+                title="exemplo@gmail.com"
+                placeholder="Email*" 
+                class="validar input"
+                value="" 
+                required>
+            <p class="erro esconder">campo obrigatório</p>
+            <input 
+                type="tel"
+                name="telefoneUsuario"
+                title="99 99999-9999"
+                placeholder="Telefone*"
+                pattern="[0-9]{2} [0-9]{5}-[0-9]{4}"
+                class="validar input"
+                value=""
+                required>
+            <p class="erro esconder">campo obrigatório</p>
+            <textarea 
+                name="texto" 
+                title="feedbackUsuario"
+                placeholder="Mensagem*" 
+                class="validar area"
+                value=""
+                required></textarea>
+            <p class="erro esconder">campo obrigatório</p>
+            <p class="texto-input">* Campos Obrigatórios</p>
+            
+            <button id="btn">Enviar</button>
+        </form>
+    </main>
+    <script src="./src/js/index.js"></script>
+</body>
+
+</html>
